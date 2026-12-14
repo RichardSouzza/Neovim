@@ -6,6 +6,10 @@ MD013:
   # Include tables
   tables: false
 
+# MD020/no-missing-space-closed-atx : No space inside hashes on closed atx style heading : https://github.com/DavidAnson/markdownlint/blob/v0.42.2/doc/md020.md
+MD020:
+  enabled: false
+
 # MD024/no-duplicate-heading : Multiple headings with the same content : https://github.com/DavidAnson/markdownlint/blob/v0.40.0/doc/md024.md
 MD024:
   enabled: false
@@ -31,4 +35,9 @@ MD041:
   enabled: false
 
 # MD047/single-trailing-newline : Files should end with a single newline character : https://github.com/DavidAnson/markdownlint/blob/v0.40.0/doc/md047.md
-MD047: false
+MD047:
+  enabled: false
+
+# MD060/table-column-style : Table column style : https://github.com/DavidAnson/markdownlint/blob/v0.40.0/doc/md060.md
+MD060:
+  enabled: false
