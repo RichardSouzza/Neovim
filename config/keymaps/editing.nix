@@ -25,6 +25,12 @@
       options.desc = "Add space in normal mode";
     }
     {
+      mode = "n";
+      key = "<S-y>";
+      action = "y$";
+      options.desc = "Yank to the end of the line";
+    }
+    {
       mode = [ "n" "i" ];
       key = "<A-[>";
       action = "<Esc>O";

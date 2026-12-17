@@ -1,7 +1,7 @@
 { lib, pkgs, ... }:
 
 let
-  inherit (pkgs) fetchFromGitHub fetchgit;
+  inherit (pkgs) fetchFromGitHub;
   inherit (pkgs.vimUtils) buildVimPlugin;
 
 in
@@ -33,6 +33,36 @@ in
       };
 
       csharp_ls.enable = false;  # C#
+
+      clangd = {                 # C++
+        enable = true;
+        settings = {
+          cmd = [
+            "clangd"
+            "--background-index"
+            "--clang-tidy"
+            "--completion-style=detailed"
+            "--fallback-style=llvm"
+            "--function-arg-placeholders"
+          ];
+          root_markers = [
+            ".git"
+            "build.ninja"
+            "compile_commands.json"
+            "compile_flags.txt"
+            "config.h.in"
+            "configure.ac"
+            "configure.in"
+            "Makefile"
+            "meson.build"
+            "meson_options.txt"
+          ];
+          initOptions = {
+            completeUnimported = true;
+            clangdFileStatus = true;
+          };
+        };
+      };
 
       cssls.enable = true;       # CSS
 
