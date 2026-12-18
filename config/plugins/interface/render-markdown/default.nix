@@ -19,9 +19,10 @@
         code = {
           width = "block";
           min_width = 80;
-          left_pad = 2;
-          right_pad = 2;
+          left_pad = 1;
+          right_pad = 1;
           language_pad = 1;
+          inline_pad = 1;
           border = "thin";
         };
         pipe_table = {
