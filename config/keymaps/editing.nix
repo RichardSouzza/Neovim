@@ -43,16 +43,28 @@
       options.desc = "Open line below";
     }
     {
-      mode = [ "n" "i" "v" ];
+      mode = [ "n" "i" ];
       key = "<A-Up>";
       action = "<CMD>silent! m .-2<CR>";
       options.desc = "Move line up";
     }
     {
-      mode = [ "n" "i" "v" ];
+      mode = [ "n" "i" ];
       key = "<A-Down>";
       action = "<CMD>silent! m .+1<CR>";
       options.desc = "Move line down";
+    }
+    {
+      mode = "v";
+      key = "<A-Up>";
+      action = ":m '<-2<CR>gv=gv";
+      options.desc = "Move selection up";
+    }
+    {
+      mode = "v";
+      key = "<A-Down>";
+      action = ":m '>+1<CR>gv=gv";
+      options.desc = "Move selection down";
     }
     {
       mode = [ "n" "i" ];
